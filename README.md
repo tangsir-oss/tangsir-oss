@@ -1,11 +1,11 @@
-## Hi there 👋
+## About me
 
 <!--
 **tangsir-oss/tangsir-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on hoem
+###🔭 I’m currently working on hoem
 - 🌱 I’m currently learning java and github flow
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
